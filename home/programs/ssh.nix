@@ -35,6 +35,15 @@ lib.mkIf pkgs.stdenv.hostPlatform.isDarwin {
     };
   };
 
+  # Listing keys here replaces 1Password's default (Personal vault only), so every key the agent should serve must be named.
+  home.file.".config/1Password/ssh/agent.toml".text = ''
+    [[ssh-keys]]
+    item = "GitHub SSH Key"
+
+    [[ssh-keys]]
+    item = "Intersect SSH Key"
+  '';
+
   home.file.".ssh/intersect.pub".text = ''
     ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJ/YY33gy1VKT1WV192IycMRCuQZLnumqFqtVt0TpyIl Intersect SSH Key
   '';
