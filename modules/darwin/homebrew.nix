@@ -35,6 +35,7 @@
       "codex"
       "orbstack"
       "tinycast"
+      "claude"
     ];
   };
 }
