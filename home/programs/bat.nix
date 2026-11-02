@@ -30,7 +30,7 @@ in {
               <key>foreground</key>
               <string>${c.fg}</string>
               <key>caret</key>
-              <string>${c.cyan}</string>
+              <string>${c.accent}</string>
               <key>lineHighlight</key>
               <string>${theme.withAlpha theme.transparency.subtle c.bg_highlight}</string>
               <key>selection</key>

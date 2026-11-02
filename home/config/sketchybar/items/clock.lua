@@ -11,7 +11,7 @@ local cal = sbar.add("item", "calendar", {
 	},
 
 	label = {
-		color = colors.teal,
+		color = colors.white,
 		width = "dynamic",
 
 		padding_left = settings.paddings,

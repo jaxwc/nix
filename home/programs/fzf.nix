@@ -18,12 +18,12 @@
       "fg+" = theme.colors.fg;
       gutter = "-1";
       header = theme.colors.orange;
-      hl = theme.colors.blue1;
-      "hl+" = theme.colors.blue1;
+      hl = theme.colors.purple;
+      "hl+" = theme.colors.purple;
       info = theme.colors.dark3;
       marker = theme.colors.accent;
       pointer = theme.colors.accent;
-      prompt = theme.colors.blue1;
+      prompt = theme.colors.accent;
       query = theme.colors.fg;
       scrollbar = theme.colors.border_highlight;
       "selected-bg" = theme.colors.bg_visual;

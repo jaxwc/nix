@@ -128,9 +128,9 @@ return {
 				hl.FloatTitle = { bg = transparent and c.none or bg_float, fg = magenta }
 
 				hl.Pmenu = { bg = transparent and c.none or bg_popup, fg = fg }
-				hl.PmenuMatch = { bg = transparent and c.none or bg_popup, fg = blue1 }
+				hl.PmenuMatch = { bg = transparent and c.none or bg_popup, fg = purple }
 				hl.PmenuSel = { bg = bg_visual, fg = accent, bold = true }
-				hl.PmenuMatchSel = { bg = bg_visual, fg = blue1, bold = true }
+				hl.PmenuMatchSel = { bg = bg_visual, fg = purple, bold = true }
 				hl.PmenuSbar = { bg = transparent and c.none or bg_popup }
 				hl.PmenuThumb = { bg = purple }
 

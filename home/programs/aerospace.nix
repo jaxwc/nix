@@ -5,8 +5,8 @@
 }: let
   profileBin = "/etc/profiles/per-user/${user}/bin";
   hex = theme.rawHexValue;
-  # Keep in sync with sketchybar's space colors (muted = active, dim = inactive)
-  activeBorderColor = "0xff${hex theme.colors.dark5}";
+  # Keep in sync with sketchybar's space colors (accent = active, dim = inactive)
+  activeBorderColor = "0xff${hex theme.colors.accent}";
   inactiveBorderColor = "0xff${hex theme.colors.dark3}";
 in {
   home.file.".aerospace.toml".text =

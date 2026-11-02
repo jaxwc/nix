@@ -55,6 +55,11 @@
       set -gx JAVA_HOME "${pkgs.jdk}"
       fish_add_path $JAVA_HOME/bin
 
+      # nix-darwin resets PATH, so put the rex that matches the running server back in front
+      if set -q REX_BIN_DIR
+        fish_add_path --path --prepend --move $REX_BIN_DIR
+      end
+
       set -gx THEME_BG "${theme.colors.bg}"
       set -gx THEME_FG "${theme.colors.fg}"
       set -gx THEME_MUTED "${theme.colors.dark5}"

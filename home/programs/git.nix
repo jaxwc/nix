@@ -40,8 +40,8 @@ in {
       theme:
         activeBorderColor: ['${c.border_highlight}', bold]
         inactiveBorderColor: ['${c.comment}']
-        searchingActiveBorderColor: ['${c.cyan}', bold]
-        optionsTextColor: ['${c.blue1}']
+        searchingActiveBorderColor: ['${c.accent}', bold]
+        optionsTextColor: ['${c.accent}']
         selectedLineBgColor: ['${c.bg_visual}']
         inactiveViewSelectedLineBgColor: ['${c.bg_highlight}']
         cherryPickedCommitFgColor: ['${c.blue}']

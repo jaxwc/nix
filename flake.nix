@@ -40,6 +40,8 @@
       url = "github:abue-ammar/homebrew-tinycast";
       flake = false;
     };
+
+    rex.url = "https://pkgs.superlogical.com/rex/nix/preview.tar.gz";
   };
 
   outputs = {
@@ -50,11 +52,12 @@
     homebrew-cask,
     homebrew-bundle,
     homebrew-tinycast,
+    rex,
     ...
   }: let
     user = "jackson";
     hostname = "Jacksons-MacBook-Pro";
-    themeName = "saffron-nightfall";
+    themeName = "heliotrope-haze";
     theme = import ./lib/theme.nix {name = themeName;};
   in {
     darwinConfigurations."${hostname}" = nix-darwin.lib.darwinSystem {
@@ -98,7 +101,7 @@
           home-manager.useGlobalPkgs = true;
           home-manager.useUserPackages = true;
           home-manager.extraSpecialArgs = {
-            inherit user theme;
+            inherit user theme rex;
           };
           home-manager.users.${user} = import ./home;
           home-manager.backupFileExtension = "backup";

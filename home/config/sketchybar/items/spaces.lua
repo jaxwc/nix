@@ -38,7 +38,7 @@ sbar.exec("@PROFILE_BIN@/aerospace list-workspaces --all", function(output)
 					space:set({
 						icon = {
 							string = selected and config.icon_on or config.icon_off,
-							color = selected and colors.muted or colors.dim,
+							color = selected and colors.accent or colors.dim,
 						},
 					})
 				end)

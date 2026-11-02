@@ -17,6 +17,7 @@ in {
       palette = "active";
 
       palettes.active = {
+        accent = c.accent;
         base = c.bg;
         mantle = c.bg_dark;
         crust = c.bg_highlight;
@@ -71,7 +72,7 @@ in {
       };
 
       directory = {
-        style = "sapphire";
+        style = "accent";
         format = "[ $path ]($style)";
         truncation_length = 2;
         substitutions = {

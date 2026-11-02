@@ -7,12 +7,12 @@ local wifi = sbar.add("item", "wifi", {
 
 	icon = {
 		string = icons.wifi.connected,
-		color = colors.blue,
+		color = colors.cyan,
 	},
 
 	label = {
 		string = "Wi-Fi",
-		color = colors.blue,
+		color = colors.cyan,
 	},
 })
 
@@ -27,11 +27,11 @@ wifi:subscribe({ "wifi_change", "system_woke" }, function(env)
 					wifi:set({
 						icon = {
 							string = icons.wifi.connected,
-							color = colors.blue,
+							color = colors.cyan,
 						},
 						label = {
 							string = ssid,
-							color = colors.blue,
+							color = colors.cyan,
 						},
 					})
 				end
