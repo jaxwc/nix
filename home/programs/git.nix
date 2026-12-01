@@ -15,7 +15,7 @@ in {
     };
     settings = {
       user.name = "jackson";
-      user.email = "jacksonwc@proton.me";
+      user.email = "j@jacksonwc.com";
 
       gpg.ssh.allowedSignersFile = "${config.home.homeDirectory}/.ssh/allowed_signers";
 
@@ -35,6 +35,7 @@ in {
   };
 
   home.file.".ssh/allowed_signers".text = ''
+    j@jacksonwc.com namespaces="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOUfVjN3hYmmXaDlfw0si0aKKHnjViSW5fQ5KynxVcZC
     jacksonwc@proton.me namespaces="git" ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOUfVjN3hYmmXaDlfw0si0aKKHnjViSW5fQ5KynxVcZC
   '';
 
