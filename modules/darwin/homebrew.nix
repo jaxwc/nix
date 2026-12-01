@@ -30,9 +30,7 @@
       "sf-symbols"
       "spotify"
       "tailscale-app"
-      "t3-code@nightly"
       "tinycast"
-      "claude"
     ];
   };
 }
