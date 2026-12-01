@@ -16,7 +16,6 @@
       }
     ];
     shellAliases = {
-      bu = "brew update && brew upgrade && brew cleanup && brew autoremove";
       icloud = "cd \"$HOME/Library/Mobile Documents/com~apple~CloudDocs\"";
       g = "git";
       ga = "git add .";
