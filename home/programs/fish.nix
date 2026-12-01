@@ -42,7 +42,7 @@
     };
     interactiveShellInit = ''
       set -g fish_greeting
-      fish_add_path --append /opt/homebrew/bin
+      fish_add_path --global --append /opt/homebrew/bin
       fish_vi_key_bindings
       # Force block cursor in all fish vi modes
       set -g fish_cursor_default block
@@ -53,7 +53,6 @@
       set -g fish_cursor_external block
 
       set -gx JAVA_HOME "${pkgs.jdk}"
-      fish_add_path $JAVA_HOME/bin
 
       # nix-darwin resets PATH, so put the rex that matches the running server back in front
       if set -q REX_BIN_DIR

@@ -5,5 +5,8 @@
 
   home.file.".hushlogin".text = "";
 
+  targets.darwin.linkApps.enable = false;
+  targets.darwin.copyApps.enable = true;
+
   programs.home-manager.enable = true;
 }

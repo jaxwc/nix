@@ -32,10 +32,6 @@
       url = "github:homebrew/homebrew-cask";
       flake = false;
     };
-    homebrew-bundle = {
-      url = "github:homebrew/homebrew-bundle";
-      flake = false;
-    };
     homebrew-tinycast = {
       url = "github:abue-ammar/homebrew-tinycast";
       flake = false;
@@ -50,7 +46,6 @@
     nix-homebrew,
     homebrew-core,
     homebrew-cask,
-    homebrew-bundle,
     homebrew-tinycast,
     rex,
     ...
@@ -80,7 +75,6 @@
             taps = {
               "homebrew/homebrew-core" = homebrew-core;
               "homebrew/homebrew-cask" = homebrew-cask;
-              "homebrew/homebrew-bundle" = homebrew-bundle;
               "abue-ammar/homebrew-tinycast" = homebrew-tinycast;
             };
           };
@@ -88,7 +82,6 @@
           homebrew.taps = [
             "homebrew/homebrew-core"
             "homebrew/homebrew-cask"
-            "homebrew/homebrew-bundle"
             {
               name = "abue-ammar/homebrew-tinycast";
               trusted = true;
