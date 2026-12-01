@@ -28,6 +28,9 @@ in {
       merge.conflictstyle = "diff3";
       diff.algorithm = "histogram";
       diff.colorMoved = "default";
+
+      # Always talk to GitHub over SSH, even for https:// remotes/clones.
+      url."git@github.com:".insteadOf = "https://github.com/";
     };
   };
 

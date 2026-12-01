@@ -2,6 +2,7 @@
   home.packages = with pkgs; [
     aerospace
     alejandra
+    antigravity-cli
     bash
     black
     clang-tools

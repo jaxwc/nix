@@ -1,3 +1,10 @@
+-- snacks.image only enables itself for terminals it recognises (kitty/ghostty/wezterm).
+-- Rex supports kitty graphics + unicode placeholders but identifies as "rex", so
+-- tell snacks to treat it like ghostty.
+if vim.env.TERM_PROGRAM == "rex" and vim.env.SNACKS_GHOSTTY == nil then
+	vim.env.SNACKS_GHOSTTY = "1"
+end
+
 return {
 	"folke/snacks.nvim",
 	dependencies = {

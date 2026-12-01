@@ -7,7 +7,6 @@
     onActivation.extraFlags = ["--force-cleanup"];
     brews = [
       "mas"
-      "mysql"
     ];
     masApps = {
       "1Password for Safari" = 1569813296;
@@ -32,8 +31,6 @@
       "spotify"
       "tailscale-app"
       "t3-code@nightly"
-      "codex"
-      "orbstack"
       "tinycast"
       "claude"
     ];
