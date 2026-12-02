@@ -21,6 +21,7 @@ return {
 				"lua_ls",
 				"graphql",
 				"pyright",
+				"ruff",
 				"eslint",
 				"clangd",
 				"jdtls",

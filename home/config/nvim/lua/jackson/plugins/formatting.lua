@@ -15,7 +15,7 @@ return {
 		formatters_by_ft = {
 			java = { "google-java-format" },
 			lua = { "stylua" },
-			python = { "isort", "black" },
+			python = { "ruff_organize_imports", "ruff_format" },
 			javascript = { "prettier" },
 			typescript = { "prettier" },
 			javascriptreact = { "prettier" },

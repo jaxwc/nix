@@ -4,7 +4,6 @@
     alejandra
     antigravity-cli
     bash
-    black
     clang-tools
     curl
     eslint_d
@@ -16,7 +15,6 @@
     jankyborders
     jdk
     jq
-    isort
     lazygit
     lua5_5
     luarocks
@@ -26,7 +24,7 @@
     pyright
     python314
     prettier
-    pylint
+    ruff
     ripgrep
     sbarlua
     sketchybar
