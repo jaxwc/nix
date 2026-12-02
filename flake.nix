@@ -77,16 +77,17 @@
               "homebrew/homebrew-cask" = homebrew-cask;
               "abue-ammar/homebrew-tinycast" = homebrew-tinycast;
             };
+            extraEnv = {
+              HOMEBREW_NO_ANALYTICS = "1";
+            };
           };
 
-          homebrew.taps = [
-            "homebrew/homebrew-core"
-            "homebrew/homebrew-cask"
-            {
-              name = "abue-ammar/homebrew-tinycast";
+          homebrew.taps =
+            map (name: {
+              inherit name;
               trusted = true;
-            }
-          ];
+            })
+            (builtins.attrNames config.nix-homebrew.taps);
         })
 
         home-manager.darwinModules.home-manager
