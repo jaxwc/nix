@@ -15,6 +15,7 @@
   environment.shells = [pkgs.fish];
 
   launchd.user.envVariables.PATH = "/etc/profiles/per-user/${user}/bin:/run/current-system/sw/bin:/usr/bin:/bin:/usr/sbin:/sbin";
+  launchd.user.envVariables.NODE_EXTRA_CA_CERTS = "/etc/ssl/certs/ca-certificates.crt";
 
   security.pam.services.sudo_local = {
     touchIdAuth = true;
