@@ -14,6 +14,7 @@
     ./zoxide.nix
     ./nh.nix
     ./uv.nix
+    ./claude-code.nix
     ./neovim.nix
     ./syncthing.nix
     ./packages.nix
