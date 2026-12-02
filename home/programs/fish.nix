@@ -10,10 +10,6 @@
         name = "sponge";
         src = pkgs.fishPlugins.sponge.src;
       }
-      {
-        name = "nvm";
-        src = pkgs.fishPlugins.nvm.src;
-      }
     ];
     shellAliases = {
       icloud = "cd \"$HOME/Library/Mobile Documents/com~apple~CloudDocs\"";

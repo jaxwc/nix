@@ -6,7 +6,6 @@
     bash
     clang-tools
     curl
-    eslint_d
     eza
     fd
     ghostscript
