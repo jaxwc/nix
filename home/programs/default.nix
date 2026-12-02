@@ -12,6 +12,7 @@
     ./sketchybar.nix
     ./starship.nix
     ./zoxide.nix
+    ./nh.nix
     ./uv.nix
     ./neovim.nix
     ./syncthing.nix
