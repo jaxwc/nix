@@ -15,6 +15,7 @@
     ./nh.nix
     ./uv.nix
     ./claude-code.nix
+    ./grimoire.nix
     ./neovim.nix
     ./syncthing.nix
     ./packages.nix
