@@ -25,7 +25,9 @@ in {
       pull.rebase = true;
 
       core.autocrlf = "input";
-      merge.conflictstyle = "diff3";
+      merge.conflictstyle = "zdiff3";
+      rerere.enabled = true;
+      commit.verbose = true;
       diff.algorithm = "histogram";
       diff.colorMoved = "default";
 
