@@ -7,6 +7,7 @@
 in {
   programs.git = {
     enable = true;
+    ignores = [".DS_Store"];
     signing = {
       format = "ssh";
       signByDefault = true;
