@@ -20,6 +20,5 @@
     ./syncthing.nix
     ./packages.nix
     ./ssh.nix
-    ./sops.nix
   ];
 }
