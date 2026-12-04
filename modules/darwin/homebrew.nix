@@ -26,6 +26,7 @@
       "ghostty"
       "obsidian"
       "protonvpn"
+      "rex-app"
       "sf-symbols"
       "spotify"
       "tailscale-app"

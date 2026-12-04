@@ -39,11 +39,11 @@
     "homebrew-cask": {
       "flake": false,
       "locked": {
-        "lastModified": 1796094159,
-        "narHash": "sha256-uDO2ZbBUojQMqZ12ppMdZibzQTmslWe/9Qc6LccUR5c=",
+        "lastModified": 1796406943,
+        "narHash": "sha256-ZgogCS6WrR47Fr1IUZg7Ob+7qSUxK3ldK9ao96mSzyc=",
         "owner": "homebrew",
         "repo": "homebrew-cask",
-        "rev": "852213abbd40657eec186d6c7a0da26693eaeeac",
+        "rev": "6b32f6f6b3f3d666cc3dc1bb616d9be82a02d792",
         "type": "github"
       },
       "original": {
@@ -159,14 +159,14 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1796075402,
-        "narHash": "sha256-cjlNbOHUR6Whhw6coEwwYteHjnPP3L7dfB7sCOXPGdw=",
+        "lastModified": 1796314905,
+        "narHash": "sha256-XsMHbwTwIsvGv53ffvOh1uXjt6u3FiDJWQxrCCQEXO0=",
         "type": "tarball",
-        "url": "https://pkgs.superlogical.com/rex/nix/preview/0.1.0-preview.26.tar.gz"
+        "url": "https://pkgs.superlogical.com/rex/nix/stable/1.0.1.tar.gz"
       },
       "original": {
         "type": "tarball",
-        "url": "https://pkgs.superlogical.com/rex/nix/preview.tar.gz"
+        "url": "https://pkgs.superlogical.com/rex/nix/stable.tar.gz"
       }
     },
     "root": {

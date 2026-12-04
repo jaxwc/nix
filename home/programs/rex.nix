@@ -5,7 +5,7 @@
 }: {
   imports = [rex.homeManagerModules.default];
 
-  # The app (and its embedded server) still comes from the DMG and updates itself.
+  # The app (and its embedded server) comes from the rex-app Homebrew cask and updates itself.
   # This installs the matching CLI, the xterm-rex terminfo entry, and the ssh guard.
   programs.rex.enable = true;
 

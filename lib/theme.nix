@@ -129,7 +129,7 @@
       };
     };
 
-    # Rex's built-in "Heliotrope Haze" (Rex Beta.app themes.json): ANSI colors, semantic UI
+    # Rex's built-in "Heliotrope Haze" (Rex.app themes.json): ANSI colors, semantic UI
     # colors (canvas, surfaces, strokes, containers), and its 256-color palette for extra shades.
     "heliotrope-haze" = {
       name = "heliotrope_haze";
